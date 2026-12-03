@@ -49,7 +49,7 @@ const About = () => {
                 <h4 className="text-xl font-bold">B.Tech in CSE (Data Science)</h4>
                 <p className="text-primary font-mono text-sm">VIT Chennai, 2023–2027</p>
               </div>
-              <p className="text-gray-500 text-sm">Current CGPA: 8.06 / 10.0</p>
+              <p className="text-gray-500 text-sm">Current CGPA: 8.10 / 10.0</p>
             </div>
 
             <div>
